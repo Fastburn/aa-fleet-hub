@@ -8,6 +8,10 @@
 
 Members see which doctrines they qualify for and exactly which skills they're short. FCs copy a pre-built fleet MOTD and push structure templates directly to their fleet via ESI. Officers manage doctrines, fits, and skill tiers entirely from the web UI, no server access required.
 
+![Doctrines page showing a pinned doctrine with its fits and readiness badges](docs/screenshots/doctrines.png)
+
+<sub>Screenshots use made-up sample pilots, corporations and doctrines.</sub>
+
 ## Contents
 
 - [Features](#features)
@@ -31,10 +35,26 @@ Members see which doctrines they qualify for and exactly which skills they're sh
 - **Character switcher**: members with multiple characters registered in memberaudit can switch between them via a "Viewing as" selector in the navigation bar. Readiness, skill pips, and hull ownership all update to reflect the selected character.
 - **Dashboard widget**: opt-in readiness summary on the Alliance Auth home page.
 
+<p>
+  <img src="docs/screenshots/fit-panel.png" width="49%" alt="Fit panel showing the EFT fit, change history and copy/ESI buttons">
+  <img src="docs/screenshots/fit-skills.png" width="49%" alt="Fit panel skills tab showing skill pips per tier">
+</p>
+
+![My Skills page with the closest-to-qualifying banner and per-tier skill grids](docs/screenshots/my-skills.png)
+
 ### For Fleet Commanders
 - **Fleet Command page**: alliance-wide readiness stats per doctrine. Displays which pilots qualify at each tier, counted both as characters and as pilots (one owner with all their alts, counted once at their best tier). Each doctrine's readiness page lists fits collapsed, showing tier counts and the most common missing skills; expand a fit for its character table, sortable by Character / Corporation / Status (click a column header). Alts and characters who can't fly a fit are hidden by default, with a count of what's hidden and one click to show them; the choice is remembered per user. When shown, alt characters are grouped directly beneath their main (indicated with a `↳` arrow and a subtle row tint).
 - **MOTDs** (Fleet Setup): MOTDs are their own records, written in an editor with a live preview of how they look in game and a configurable quick-link dropdown for common Mumble channels or other links. One click to copy. Anyone with Fleet Setup access can make MOTDs and edit or delete their own. A doctrine can have several MOTDs with one marked default; doctrine managers attach MOTDs to doctrines and can make an attached MOTD public, so all members who can see the doctrine can copy it. Wherever an MOTD is shown it links back to Fleet Setup.
 - **Apply Structure**: visual fleet structure tree (wings, squads, free-move flag) with an MOTD picker. One click pushes the structure and the chosen MOTD to your active fleet via ESI. Shows last-applied time per template. Anyone with Fleet Setup access can apply. Structures linked to "Visible to all members" doctrines can also be applied by any member with `basic_access` from the Doctrines page, with that doctrine's own MOTDs, useful for home defence or standing fleet ops.
+
+<p>
+  <img src="docs/screenshots/fleet-command.png" width="49%" alt="Fleet Command page with readiness counts per fit">
+  <img src="docs/screenshots/readiness.png" width="49%" alt="Doctrine readiness page with a fit expanded to its character table, alts grouped under mains">
+</p>
+<p>
+  <img src="docs/screenshots/fleet-setup.png" width="49%" alt="Fleet Setup page with MOTDs and a fleet structure tree">
+  <img src="docs/screenshots/motd-editor.png" width="49%" alt="MOTD editor with toolbar and in-game preview">
+</p>
 
 ### For Officers
 - **Doctrine and fit management**: create, edit, archive, and restore doctrines. Add fits with EFT paste; organise them into skill tiers per doctrine. Move or copy fits between doctrines.
